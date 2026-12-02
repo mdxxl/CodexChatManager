@@ -292,7 +292,6 @@ impl Canvas {
 
     fn draw_text(&self, draw: impl FnOnce(*mut GpGraphics)) {
         self.shape(|graphics| unsafe {
-            // Text is drawn onto the opaque back buffer at the window's monitor DPI.
             GdipSetPixelOffsetMode(graphics, PixelOffsetModeNone);
             GdipSetTextRenderingHint(graphics, TextRenderingHintClearTypeGridFit);
             draw(graphics);

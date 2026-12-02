@@ -1792,7 +1792,6 @@ impl App {
         let search = self.search_edit_visible().then(|| self.layout().edit);
         self.position_edit(self.search, search, true);
         let dl = self.dialog_layout;
-        // The dialog's controls take part in the fade as part of the painted frame.
         let visible = self.dialog_transition.is_none();
         self.position_edit(
             self.entry,
