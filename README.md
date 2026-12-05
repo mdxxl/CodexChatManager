@@ -1,4 +1,4 @@
-![Codex Chat Manager](assets/banner-rounded.png)
+![Codex Chat Manager](assets/codex-chat-manager-banner.png)
 
 [English](#english) · [Русский](#русский)
 
